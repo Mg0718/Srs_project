@@ -1,0 +1,392 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gov.in",
+      "password": "admin123",
+      "name": "Admin User",
+      "role": "admin",
+      "department": "System Admin"
+    },
+    {
+      "id": "2",
+      "email": "recruiter@gov.in",
+      "password": "recruiter123",
+      "name": "Rajesh Singh",
+      "role": "recruiter",
+      "department": "Department of Administrative Services"
+    },
+    {
+      "id": "3",
+      "email": "interviewer@gov.in",
+      "password": "interviewer123",
+      "name": "Dr. Priya Verma",
+      "role": "recruiter",
+      "department": "Department of Public Works"
+    },
+    {
+      "id": "4",
+      "email": "applicant@gov.in",
+      "password": "applicant123",
+      "name": "Rajesh Kumar",
+      "role": "applicant",
+      "department": null
+    },
+    {
+      "id": "5",
+      "email": "audit@gov.in",
+      "password": "audit123",
+      "name": "Compliance Officer",
+      "role": "admin",
+      "department": "Audit and Compliance"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Front Desk Officer",
+      "department": "Department of Administrative Services",
+      "location": "New Delhi",
+      "shift": "Day Shift (9 AM - 5 PM)",
+      "status": "Published",
+      "applicants": 45,
+      "postedDate": "2025-12-20",
+      "closeDate": "2026-01-15",
+      "description": "We are seeking a dedicated Front Desk Officer to manage reception duties and provide excellent customer service to visitors and staff.",
+      "responsibilities": [
+        "Greet and assist visitors in a professional manner",
+        "Answer and direct phone calls",
+        "Maintain visitor logs and issue visitor passes",
+        "Manage appointment schedules",
+        "Handle incoming and outgoing mail"
+      ],
+      "eligibility": [
+        "Bachelor's degree in any discipline",
+        "Minimum 2 years of front desk experience",
+        "Excellent communication skills in English and Hindi",
+        "Proficiency in MS Office",
+        "Age: 21-35 years"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Reception Desk Executive",
+      "department": "Department of Public Works",
+      "location": "Mumbai",
+      "shift": "Morning Shift (8 AM - 4 PM)",
+      "status": "Published",
+      "applicants": 32,
+      "postedDate": "2025-12-18",
+      "closeDate": "2026-01-10",
+      "description": "Looking for a Reception Desk Executive to handle front office operations and visitor management.",
+      "responsibilities": [
+        "Manage front desk operations",
+        "Coordinate with various departments",
+        "Handle visitor inquiries",
+        "Maintain records and documentation"
+      ],
+      "eligibility": [
+        "Bachelor's degree required",
+        "2+ years experience in similar role",
+        "Good communication skills",
+        "Computer proficiency"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Front Office Assistant",
+      "department": "Department of Health Services",
+      "location": "Bangalore",
+      "shift": "Day Shift (9 AM - 5 PM)",
+      "status": "Draft",
+      "applicants": 0,
+      "postedDate": "2025-12-25",
+      "closeDate": "2026-01-20",
+      "description": "Front Office Assistant needed for health services department.",
+      "responsibilities": [
+        "Assist with front office tasks",
+        "Manage patient inquiries",
+        "Schedule appointments",
+        "Maintain records"
+      ],
+      "eligibility": [
+        "Bachelor's degree",
+        "1-2 years experience",
+        "Healthcare background preferred"
+      ]
+    },
+    {
+      "id": "7aa4",
+      "title": "new",
+      "description": "1",
+      "department": "reception",
+      "location": "India",
+      "shiftTimings": "12-12",
+      "tenure": "5",
+      "eligibilityCriteria": "+2",
+      "status": "Published",
+      "applicants": 0,
+      "postedDate": "2025-12-29"
+    }
+  ],
+  "applications": [
+    {
+      "id": "1",
+      "candidateName": "Rajesh Kumar",
+      "jobTitle": "Front Desk Officer",
+      "jobId": 1,
+      "department": "Administrative Services",
+      "appliedDate": "2025-12-22",
+      "status": "Rejected",
+      "experience": "3 years",
+      "email": "rajesh.kumar@example.com",
+      "phone": "+91 98765 43210"
+    },
+    {
+      "id": "2",
+      "candidateName": "Priya Sharma",
+      "jobTitle": "Reception Desk Executive",
+      "jobId": 2,
+      "department": "Public Works",
+      "appliedDate": "2025-12-21",
+      "status": "Interview Completed",
+      "experience": "2 years",
+      "email": "priya.sharma@example.com",
+      "phone": "+91 98765 43211"
+    },
+    {
+      "id": "3",
+      "candidateName": "Amit Patel",
+      "jobTitle": "Front Desk Officer",
+      "jobId": 1,
+      "department": "Administrative Services",
+      "appliedDate": "2025-12-20",
+      "status": "Rejected",
+      "experience": "4 years",
+      "email": "amit.patel@example.com",
+      "phone": "+91 98765 43212"
+    },
+    {
+      "id": "8a6e",
+      "jobId": "1",
+      "jobTitle": "Front Desk Officer",
+      "department": "Department of Administrative Services",
+      "candidateName": "ABCD",
+      "email": "abcd@gmail.com",
+      "phone": "1234567890",
+      "resume": "http://www.resume.com",
+      "appliedDate": "2025-12-29",
+      "status": "Interview Scheduled"
+    },
+    {
+      "id": "a50c",
+      "jobId": "7aa4",
+      "jobTitle": "new",
+      "department": "reception",
+      "candidateName": "Rajesh",
+      "email": "applicant@gov.in",
+      "phone": "1234567890",
+      "resume": "https://www.resume.com",
+      "appliedDate": "2025-12-29",
+      "status": "Interview Scheduled",
+      "feedback": {
+        "rating": 0,
+        "comments": ""
+      }
+    }
+  ],
+  "interviews": [
+    {
+      "id": "1",
+      "applicationId": 3,
+      "candidateName": "Amit Patel",
+      "jobTitle": "Front Desk Officer",
+      "date": "2025-12-28",
+      "time": "10:00 AM",
+      "mode": "In-Person",
+      "venue": "Conference Room A, Block 3",
+      "panelMembers": [
+        "Dr. Singh",
+        "Ms. Verma"
+      ],
+      "status": "Completed"
+    },
+    {
+      "id": "2",
+      "applicationId": 2,
+      "candidateName": "Priya Sharma",
+      "jobTitle": "Reception Desk Executive",
+      "date": "2025-12-29",
+      "time": "2:00 PM",
+      "mode": "Virtual",
+      "venue": "Meeting Link: meet.gov.in/abc123",
+      "panelMembers": [
+        "Mr. Kumar",
+        "Ms. Reddy"
+      ],
+      "status": "Completed"
+    },
+    {
+      "id": "3a13",
+      "applicationId": "8a6e",
+      "candidateName": "ABCD",
+      "jobTitle": "Front Desk Officer",
+      "date": "2025-12-29",
+      "time": "10:00 AM",
+      "mode": "In-Person",
+      "venue": "Conference Room C, Block 1",
+      "panelMembers": [
+        "Dr. Verma",
+        "Mr. Singh"
+      ],
+      "status": "Scheduled"
+    },
+    {
+      "id": "9886",
+      "applicationId": "a50c",
+      "candidateName": "Rajesh",
+      "jobTitle": "new",
+      "date": "2025-12-29",
+      "time": "3:00 PM",
+      "mode": "In-Person",
+      "venue": "Conference Room D, Block 2",
+      "panelMembers": [
+        "Ms. Reddy",
+        "Mr. Kumar"
+      ],
+      "status": "Rejected"
+    },
+    {
+      "id": "bc6a",
+      "applicationId": "a50c",
+      "candidateName": "Rajesh",
+      "jobTitle": "new",
+      "date": "2025-12-29",
+      "time": "10:00 AM",
+      "mode": "In-Person",
+      "venue": "To be decided",
+      "panelMembers": [
+        "Panel Member"
+      ],
+      "status": "Completed"
+    },
+    {
+      "id": "a778",
+      "applicationId": "a50c",
+      "candidateName": "Rajesh",
+      "jobTitle": "new",
+      "date": "2025-12-29",
+      "time": "10:00 AM",
+      "mode": "In-Person",
+      "venue": "To be decided",
+      "panelMembers": [
+        "Panel Member"
+      ],
+      "status": "Selected"
+    },
+    {
+      "id": "1cd0",
+      "applicationId": "a50c",
+      "candidateName": "Rajesh",
+      "jobTitle": "new",
+      "date": "2025-12-29",
+      "time": "10:00 AM",
+      "mode": "In-Person",
+      "venue": "To be decided",
+      "panelMembers": [
+        "Panel Member"
+      ],
+      "status": "Scheduled"
+    }
+  ],
+  "dashboardStats": {
+    "activePostings": 12,
+    "totalApplications": 248,
+    "scheduledInterviews": 18,
+    "selectionsMade": 34
+  },
+  "recentActivity": [
+    {
+      "id": "1",
+      "type": "application",
+      "text": "New application received for Front Desk Officer - Delhi",
+      "time": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "type": "interview",
+      "text": "Interview scheduled for candidate #2451",
+      "time": "4 hours ago"
+    },
+    {
+      "id": "3",
+      "type": "feedback",
+      "text": "Feedback submitted for candidate #2448",
+      "time": "Yesterday"
+    },
+    {
+      "id": "4",
+      "type": "selection",
+      "text": "Selection finalized for Front Desk Officer - Mumbai",
+      "time": "2 days ago"
+    }
+  ],
+  "applicationStatus": {
+    "applicationId": "APP-2025-001234",
+    "candidateName": "Your Application",
+    "jobTitle": "Front Desk Officer",
+    "department": "Department of Administrative Services",
+    "submittedDate": "2025-12-22",
+    "currentStatus": "Interview Scheduled",
+    "timeline": [
+      {
+        "status": "Application Submitted",
+        "date": "2025-12-22",
+        "time": "10:30 AM",
+        "completed": true,
+        "description": "Your application has been successfully submitted"
+      },
+      {
+        "status": "Under Review",
+        "date": "2025-12-23",
+        "time": "2:15 PM",
+        "completed": true,
+        "description": "Application is being reviewed by the hiring team"
+      },
+      {
+        "status": "Shortlisted",
+        "date": "2025-12-24",
+        "time": "4:00 PM",
+        "completed": true,
+        "description": "Congratulations! You have been shortlisted for interview"
+      },
+      {
+        "status": "Interview Scheduled",
+        "date": "2025-12-28",
+        "time": "10:00 AM",
+        "completed": false,
+        "current": true,
+        "description": "Interview scheduled at Conference Room A, Block 3"
+      },
+      {
+        "status": "Interview Completed",
+        "date": null,
+        "time": null,
+        "completed": false,
+        "description": "Interview evaluation pending"
+      },
+      {
+        "status": "Final Decision",
+        "date": null,
+        "time": null,
+        "completed": false,
+        "description": "Final selection decision pending"
+      }
+    ]
+  },
+  "feedbackForm": {
+    "candidateName": "Amit Patel",
+    "jobTitle": "Front Desk Officer",
+    "interviewDate": "2025-12-27"
+  }
+}
