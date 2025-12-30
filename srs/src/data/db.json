@@ -149,7 +149,7 @@
       "jobId": 2,
       "department": "Public Works",
       "appliedDate": "2025-12-21",
-      "status": "Rejected",
+      "status": "Interview Completed",
       "experience": "2 years",
       "email": "priya.sharma@example.com",
       "phone": "+91 98765 43211"
@@ -190,8 +190,8 @@
       "appliedDate": "2025-12-29",
       "status": "Interview Scheduled",
       "feedback": {
-        "rating": 5,
-        "comments": "Nice "
+        "rating": 0,
+        "comments": ""
       }
     }
   ],
@@ -224,7 +224,7 @@
         "Mr. Kumar",
         "Ms. Reddy"
       ],
-      "status": "Scheduled"
+      "status": "Completed"
     },
     {
       "id": "3a13",
